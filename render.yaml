@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ashok-hiremath-portfolio
+    runtime: static
+    buildCommand: npm run build
+    publishDir: dist
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: max-age=31536000
