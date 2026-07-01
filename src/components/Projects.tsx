@@ -157,7 +157,7 @@ export const Projects: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           />
-          <p className="text-sm text-slate-400 dark:text-slate-400 light:text-slate-600 mt-4 max-w-lg mx-auto font-sans">
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-4 max-w-lg mx-auto font-sans">
             Explore a selection of my featured academic and business automation projects.
           </p>
         </div>
@@ -174,7 +174,7 @@ export const Projects: React.FC = () => {
               className={`px-5 py-2 text-sm font-semibold rounded-full border transition-all duration-300 font-sans ${
                 filter === category
                   ? 'bg-gradient-to-r from-primary to-secondary border-transparent text-white shadow-[0_0_15px_rgba(99,102,241,0.4)]'
-                  : 'bg-white/5 dark:bg-white/5 light:bg-black/5 border-white/5 dark:border-white/5 light:border-black/5 hover:border-slate-500 hover:text-white dark:hover:text-white light:hover:text-slate-900 text-slate-400 dark:text-slate-400 light:text-slate-700'
+                  : 'bg-black/5 dark:bg-white/5 border-black/5 dark:border-white/5 hover:border-slate-500 hover:text-slate-900 dark:hover:text-white text-slate-700 dark:text-slate-400'
               }`}
             >
               {category}
@@ -196,20 +196,20 @@ export const Projects: React.FC = () => {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.4 }}
-                className="flex flex-col h-full rounded-2xl glass-card border border-white/5 overflow-hidden group interactive-card"
+                className="flex flex-col h-full rounded-2xl glass-card border border-black/5 dark:border-white/5 overflow-hidden group interactive-card"
               >
                 {/* Tech Stack Banner */}
-                <div className="px-5 py-4 bg-white/2 dark:bg-white/2 light:bg-black/2 border-b border-white/5 dark:border-white/5 light:border-black/5 flex flex-wrap gap-1.5">
+                <div className="px-5 py-4 bg-black/2 dark:bg-white/2 border-b border-black/5 dark:border-white/5 flex flex-wrap gap-1.5">
                   {project.technologies.slice(0, 3).map((tech, idx) => (
                     <span 
                       key={idx}
-                      className="px-2.5 py-0.5 text-[10px] font-bold rounded bg-slate-950/40 text-accent uppercase font-mono tracking-wide"
+                      className="px-2.5 py-0.5 text-[10px] font-bold rounded bg-slate-200 dark:bg-slate-950/40 text-indigo-600 dark:text-accent uppercase font-mono tracking-wide"
                     >
                       {tech}
                     </span>
                   ))}
                   {project.technologies.length > 3 && (
-                    <span className="px-2 py-0.5 text-[10px] font-bold rounded bg-slate-950/40 text-slate-400 font-mono">
+                    <span className="px-2 py-0.5 text-[10px] font-bold rounded bg-slate-200 dark:bg-slate-950/40 text-slate-500 dark:text-slate-400 font-mono">
                       +{project.technologies.length - 3}
                     </span>
                   )}
@@ -221,10 +221,10 @@ export const Projects: React.FC = () => {
                     <span className="text-[10px] font-semibold text-secondary uppercase tracking-wider font-sans">
                       {project.category}
                     </span>
-                    <h3 className="text-xl font-display font-bold text-white dark:text-white light:text-slate-800 mt-1 leading-tight group-hover:text-accent transition-colors duration-300">
+                    <h3 className="text-xl font-display font-bold text-slate-800 dark:text-white mt-1 leading-tight group-hover:text-accent transition-colors duration-300">
                       {project.title}
                     </h3>
-                    <p className="text-sm text-slate-350 dark:text-slate-350 light:text-slate-700 font-sans mt-2.5 font-light leading-relaxed">
+                    <p className="text-sm text-slate-700 dark:text-slate-300 font-sans mt-2.5 font-light leading-relaxed">
                       {project.description}
                     </p>
                   </div>
@@ -236,11 +236,11 @@ export const Projects: React.FC = () => {
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: 'auto' }}
                         exit={{ opacity: 0, height: 0 }}
-                        className="space-y-3 pt-2 text-xs border-t border-white/5"
+                        className="space-y-3 pt-2 text-xs border-t border-black/5 dark:border-white/5"
                       >
                         <div>
                           <h4 className="font-bold text-accent uppercase mb-1 font-sans">Key Features:</h4>
-                          <ul className="space-y-1 text-slate-300 font-sans font-light">
+                          <ul className="space-y-1 text-slate-700 dark:text-slate-300 font-sans font-light">
                             {project.features.map((feat, idx) => (
                               <li key={idx} className="flex items-start space-x-1.5">
                                 <CheckCircle size={12} className="text-primary shrink-0 mt-0.5" />
@@ -251,14 +251,14 @@ export const Projects: React.FC = () => {
                         </div>
                         <div>
                           <h4 className="font-bold text-secondary uppercase mb-1 font-sans">Impact:</h4>
-                          <p className="text-slate-350 font-sans font-light leading-relaxed">{project.impact}</p>
+                          <p className="text-slate-700 dark:text-slate-350 font-sans font-light leading-relaxed">{project.impact}</p>
                         </div>
                         {project.technologies.length > 3 && (
                           <div>
                             <h4 className="font-bold text-slate-400 uppercase mb-1 font-sans">All Techs:</h4>
                             <div className="flex flex-wrap gap-1">
                               {project.technologies.map((t, idx) => (
-                                <span key={idx} className="px-1.5 py-0.5 rounded bg-slate-900 border border-white/5 text-slate-400 font-mono text-[9px]">{t}</span>
+                                <span key={idx} className="px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-900 border border-black/5 dark:border-white/5 text-slate-600 dark:text-slate-400 font-mono text-[9px]">{t}</span>
                               ))}
                             </div>
                           </div>
@@ -269,7 +269,7 @@ export const Projects: React.FC = () => {
                     {/* Toggle Button */}
                     <button
                       onClick={() => setExpandedId(expandedId === project.id ? null : project.id)}
-                      className="text-xs font-semibold text-accent hover:text-white dark:hover:text-white light:hover:text-slate-900 flex items-center space-x-1 transition-colors duration-300"
+                      className="text-xs font-semibold text-accent hover:text-slate-900 dark:hover:text-white flex items-center space-x-1 transition-colors duration-300"
                     >
                       <span>{expandedId === project.id ? 'Show Less' : 'View Full Details & Impact'}</span>
                     </button>
@@ -277,8 +277,8 @@ export const Projects: React.FC = () => {
                 </div>
 
                 {/* Footer Action Links */}
-                <div className="px-6 py-4 bg-white/2 dark:bg-white/2 light:bg-black/2 border-t border-white/5 dark:border-white/5 light:border-black/5 flex items-center justify-between">
-                  <span className="inline-flex items-center text-xs font-mono text-slate-400">
+                <div className="px-6 py-4 bg-black/2 dark:bg-white/2 border-t border-black/5 dark:border-white/5 flex items-center justify-between">
+                  <span className="inline-flex items-center text-xs font-mono text-slate-500 dark:text-slate-400">
                     <Code size={13} className="mr-1 text-primary animate-pulse" />
                     <span>Active Repo</span>
                   </span>
@@ -289,7 +289,7 @@ export const Projects: React.FC = () => {
                         href={project.githubUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="p-1.5 text-slate-400 hover:text-white dark:hover:text-white light:hover:text-slate-900 rounded-lg hover:bg-white/5 transition-all duration-300"
+                        className="p-1.5 text-slate-500 hover:text-slate-900 dark:hover:text-white rounded-lg hover:bg-black/5 dark:hover:bg-white/5 transition-all duration-300"
                         title="GitHub Repository"
                       >
                         <Github size={18} />
@@ -300,7 +300,7 @@ export const Projects: React.FC = () => {
                         href={project.demoUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="p-1.5 text-slate-400 hover:text-accent rounded-lg hover:bg-white/5 transition-all duration-300"
+                        className="p-1.5 text-slate-500 hover:text-slate-900 dark:hover:text-white rounded-lg hover:bg-black/5 dark:hover:bg-white/5 transition-all duration-300"
                         title="Live Demo"
                       >
                         <ExternalLink size={18} />

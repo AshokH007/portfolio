@@ -93,7 +93,7 @@ export const Stats: React.FC = () => {
   return (
     <section 
       ref={sectionRef}
-      className="relative py-16 bg-dark-bg/60 border-y border-white/5 dark:border-white/5 light:border-black/5"
+      className="relative py-16 bg-slate-100/50 dark:bg-dark-bg/60 border-y border-black/5 dark:border-white/5"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
@@ -107,18 +107,18 @@ export const Stats: React.FC = () => {
               transition={{ duration: 0.5, delay: idx * 0.05 }}
             >
               {/* Stat Icon */}
-              <div className="p-3 rounded-xl bg-white/5 dark:bg-white/5 light:bg-black/5 border border-white/5">
+              <div className="p-3 rounded-xl bg-black/5 dark:bg-white/5 border border-black/5 dark:border-white/5">
                 {stat.icon}
               </div>
 
               {/* Counter Number */}
-              <div className="text-3xl sm:text-4xl font-display font-black text-white dark:text-white light:text-slate-800">
+              <div className="text-3xl sm:text-4xl font-display font-black text-slate-800 dark:text-white">
                 <span>{counts[idx]}</span>
                 <span className="text-accent">{stat.suffix}</span>
               </div>
 
               {/* Label */}
-              <div className="text-xs sm:text-sm text-slate-400 dark:text-slate-400 light:text-slate-600 font-sans font-medium tracking-wide">
+              <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 font-sans font-medium tracking-wide">
                 {stat.label}
               </div>
             </motion.div>

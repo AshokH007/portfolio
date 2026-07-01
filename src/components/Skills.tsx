@@ -111,7 +111,7 @@ export const Skills: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           />
-          <p className="text-sm text-slate-400 dark:text-slate-400 light:text-slate-600 mt-4 max-w-lg mx-auto">
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-4 max-w-lg mx-auto">
             A comprehensive list of core competencies, programming languages, and tech stacks I have mastered.
           </p>
         </div>
@@ -121,18 +121,18 @@ export const Skills: React.FC = () => {
           {skillCategories.map((category, catIdx) => (
             <motion.div
               key={catIdx}
-              className="p-6 rounded-2xl glass-card border border-white/5 space-y-6 flex flex-col justify-between"
+              className="p-6 rounded-2xl glass-card border border-black/5 dark:border-white/5 space-y-6 flex flex-col justify-between"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: catIdx * 0.1 }}
             >
               {/* Category Header */}
-              <div className="flex items-center space-x-3 pb-3 border-b border-white/5 dark:border-white/5 light:border-black/5">
+              <div className="flex items-center space-x-3 pb-3 border-b border-black/5 dark:border-white/5">
                 <div className={`p-2.5 rounded-xl bg-gradient-to-br ${category.color} text-white shadow-lg`}>
                   {category.icon}
                 </div>
-                <h3 className="text-lg font-display font-bold text-white dark:text-white light:text-slate-800">
+                <h3 className="text-lg font-display font-bold text-slate-800 dark:text-white">
                   {category.title}
                 </h3>
               </div>
@@ -141,12 +141,12 @@ export const Skills: React.FC = () => {
               <div className="space-y-4 flex-grow">
                 {category.skills.map((skill, skillIdx) => (
                   <div key={skillIdx} className="space-y-1.5">
-                    <div className="flex justify-between items-center text-xs font-semibold text-slate-300 dark:text-slate-300 light:text-slate-700">
+                    <div className="flex justify-between items-center text-xs font-semibold text-slate-700 dark:text-slate-300">
                       <span className="font-sans font-medium">{skill.name}</span>
                       <span className="font-mono text-accent">{skill.level}%</span>
                     </div>
                     {/* Track */}
-                    <div className="h-2 w-full bg-slate-900/50 dark:bg-slate-900/50 light:bg-slate-200/55 rounded-full overflow-hidden">
+                    <div className="h-2 w-full bg-slate-200/60 dark:bg-slate-900/50 rounded-full overflow-hidden">
                       {/* Bar Fill */}
                       <motion.div
                         className={`h-full rounded-full bg-gradient-to-r ${category.color}`}

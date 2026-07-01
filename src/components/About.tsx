@@ -60,10 +60,10 @@ export const About: React.FC = () => {
             transition={{ duration: 0.8 }}
           >
             <div className="space-y-4">
-              <h3 className="text-2xl font-display font-bold text-white dark:text-white light:text-slate-800">
+              <h3 className="text-2xl font-display font-bold text-slate-850 dark:text-white">
                 Transforming Ambitions Into Realities
               </h3>
-              <p className="text-slate-300 dark:text-slate-300 light:text-slate-700 leading-relaxed text-base font-sans">
+              <p className="text-slate-700 dark:text-slate-300 leading-relaxed text-base font-sans">
                 I am an Artificial Intelligence & Machine Learning graduate passionate about building innovative software solutions and modern web applications. I specialize in Full-Stack Development, Python programming, AI-powered applications, and business automation systems. I enjoy transforming ideas into scalable and user-friendly digital products while continuously learning and adapting to new technologies.
               </p>
             </div>
@@ -77,10 +77,10 @@ export const About: React.FC = () => {
                 {expertiseList.map((item, idx) => (
                   <div 
                     key={idx} 
-                    className="flex items-start space-x-2.5 p-3 rounded-xl border border-white/5 bg-white/2 dark:bg-white/2 light:bg-black/2 hover:bg-white/5 transition-all duration-300 interactive-card"
+                    className="flex items-start space-x-2.5 p-3 rounded-xl border border-black/5 dark:border-white/5 bg-black/2 dark:bg-white/2 hover:bg-black/5 dark:hover:bg-white/5 transition-all duration-300 interactive-card"
                   >
                     <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                    <span className="text-sm font-medium text-slate-300 dark:text-slate-300 light:text-slate-700 font-sans">
+                    <span className="text-sm font-medium text-slate-700 dark:text-slate-300 font-sans">
                       {item}
                     </span>
                   </div>
@@ -105,10 +105,10 @@ export const About: React.FC = () => {
                   <BookOpen size={22} />
                 </div>
                 <div>
-                  <h4 className="text-xs font-semibold text-slate-400 dark:text-slate-400 light:text-slate-500 uppercase tracking-wider">
+                  <h4 className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
                     Education
                   </h4>
-                  <p className="text-base font-bold text-white dark:text-white light:text-slate-800 font-display mt-0.5">
+                  <p className="text-base font-bold text-slate-850 dark:text-white font-display mt-0.5">
                     B.E. in Artificial Intelligence & Machine Learning
                   </p>
                   <p className="text-xs text-slate-400 font-medium">Karnataka, India</p>
@@ -121,10 +121,10 @@ export const About: React.FC = () => {
                   <MapPin size={22} />
                 </div>
                 <div>
-                  <h4 className="text-xs font-semibold text-slate-400 dark:text-slate-400 light:text-slate-500 uppercase tracking-wider">
+                  <h4 className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
                     Location
                   </h4>
-                  <p className="text-base font-bold text-white dark:text-white light:text-slate-800 font-display mt-0.5">
+                  <p className="text-base font-bold text-slate-850 dark:text-white font-display mt-0.5">
                     Karnataka, India
                   </p>
                 </div>
@@ -136,10 +136,10 @@ export const About: React.FC = () => {
                   <Globe size={22} />
                 </div>
                 <div>
-                  <h4 className="text-xs font-semibold text-slate-400 dark:text-slate-400 light:text-slate-500 uppercase tracking-wider">
+                  <h4 className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
                     Languages Spoken
                   </h4>
-                  <p className="text-base font-bold text-white dark:text-white light:text-slate-800 font-display mt-0.5">
+                  <p className="text-base font-bold text-slate-850 dark:text-white font-display mt-0.5">
                     English, Kannada, Hindi
                   </p>
                 </div>
@@ -148,7 +148,7 @@ export const About: React.FC = () => {
 
             {/* Interests Badges */}
             <div className="p-6 rounded-2xl glass-card space-y-4">
-              <h4 className="text-sm font-semibold text-slate-300 dark:text-slate-300 light:text-slate-700 uppercase tracking-wider">
+              <h4 className="text-sm font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
                 My Interests
               </h4>
               <div className="flex flex-wrap gap-2.5">

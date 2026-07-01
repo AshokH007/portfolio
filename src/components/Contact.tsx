@@ -98,7 +98,7 @@ export const Contact: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           />
-          <p className="text-sm text-slate-400 dark:text-slate-400 light:text-slate-600 mt-4 max-w-lg mx-auto font-sans">
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-4 max-w-lg mx-auto font-sans">
             Have a project idea, job opportunity, or want to discuss AI automation? Feel free to contact me.
           </p>
         </div>
@@ -114,47 +114,47 @@ export const Contact: React.FC = () => {
             transition={{ duration: 0.8 }}
           >
             <div className="space-y-4">
-              <h3 className="text-2xl font-display font-bold text-white dark:text-white light:text-slate-800">
+              <h3 className="text-2xl font-display font-bold text-slate-800 dark:text-white">
                 Let's Create Something Great
               </h3>
-              <p className="text-sm text-slate-350 dark:text-slate-350 light:text-slate-700 leading-relaxed font-sans font-light">
+              <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-sans font-light">
                 I am always open to freelance gigs, collaborations, or discussing engineering/AI roles. Drop a message using the form, or reach out through email or socials.
               </p>
             </div>
 
             {/* Contact details */}
             <div className="space-y-4 font-sans">
-              <div className="flex items-center space-x-4 p-4 rounded-xl glass-card border border-white/5">
+              <div className="flex items-center space-x-4 p-4 rounded-xl glass-card border border-black/5 dark:border-white/5">
                 <div className="p-3 rounded-xl bg-primary/10 border border-primary/20 text-primary">
                   <Mail size={18} />
                 </div>
                 <div>
-                  <h4 className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider">Email Address</h4>
-                  <a href="mailto:ashokhiremath0070@gmail.com" className="text-sm font-semibold text-white dark:text-white light:text-slate-800 hover:text-accent transition-colors duration-300">
+                  <h4 className="text-[10px] font-semibold text-slate-550 dark:text-slate-400 uppercase tracking-wider">Email Address</h4>
+                  <a href="mailto:ashokhiremath0070@gmail.com" className="text-sm font-semibold text-slate-800 dark:text-white hover:text-accent transition-colors duration-300">
                     ashokhiremath0070@gmail.com
                   </a>
                 </div>
               </div>
 
-              <div className="flex items-center space-x-4 p-4 rounded-xl glass-card border border-white/5">
+              <div className="flex items-center space-x-4 p-4 rounded-xl glass-card border border-black/5 dark:border-white/5">
                 <div className="p-3 rounded-xl bg-accent/10 border border-accent/20 text-accent">
                   <Phone size={18} />
                 </div>
                 <div>
-                  <h4 className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider">Phone Number</h4>
-                  <a href="tel:+919019036730" className="text-sm font-semibold text-white dark:text-white light:text-slate-800 hover:text-accent transition-colors duration-300">
+                  <h4 className="text-[10px] font-semibold text-slate-550 dark:text-slate-400 uppercase tracking-wider">Phone Number</h4>
+                  <a href="tel:+919019036730" className="text-sm font-semibold text-slate-800 dark:text-white hover:text-accent transition-colors duration-300">
                     +91 9019036730
                   </a>
                 </div>
               </div>
 
-              <div className="flex items-center space-x-4 p-4 rounded-xl glass-card border border-white/5">
+              <div className="flex items-center space-x-4 p-4 rounded-xl glass-card border border-black/5 dark:border-white/5">
                 <div className="p-3 rounded-xl bg-secondary/10 border border-secondary/20 text-secondary">
                   <MapPin size={18} />
                 </div>
                 <div>
-                  <h4 className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider">Location</h4>
-                  <p className="text-sm font-semibold text-white dark:text-white light:text-slate-800">
+                  <h4 className="text-[10px] font-semibold text-slate-550 dark:text-slate-400 uppercase tracking-wider">Location</h4>
+                  <p className="text-sm font-semibold text-slate-800 dark:text-white">
                     Karnataka, India
                   </p>
                 </div>
@@ -166,9 +166,9 @@ export const Contact: React.FC = () => {
               <h4 className="text-xs font-semibold text-slate-400 uppercase tracking-wider font-sans">Connect With Me</h4>
               <div className="flex items-center space-x-3.5">
                 {[
-                  { icon: <Github size={20} />, href: 'https://github.com', color: 'hover:text-white hover:border-white hover:shadow-[0_0_15px_rgba(255,255,255,0.2)]' },
-                  { icon: <Linkedin size={20} />, href: 'https://linkedin.com', color: 'hover:text-blue-400 hover:border-blue-400 hover:shadow-[0_0_15px_rgba(96,165,250,0.2)]' },
-                  { icon: <Instagram size={20} />, href: 'https://instagram.com', color: 'hover:text-pink-400 hover:border-pink-400 hover:shadow-[0_0_15px_rgba(244,63,94,0.2)]' },
+                  { icon: <Github size={20} />, href: 'https://github.com', color: 'hover:text-slate-900 dark:hover:text-white hover:border-slate-500 hover:shadow-[0_0_15px_rgba(255,255,255,0.2)]' },
+                  { icon: <Linkedin size={20} />, href: 'https://linkedin.com', color: 'hover:text-blue-500 hover:border-blue-500 hover:shadow-[0_0_15px_rgba(96,165,250,0.2)]' },
+                  { icon: <Instagram size={20} />, href: 'https://instagram.com', color: 'hover:text-pink-500 hover:border-pink-500 hover:shadow-[0_0_15px_rgba(244,63,94,0.2)]' },
                   { icon: <Youtube size={20} />, href: 'https://youtube.com', color: 'hover:text-red-500 hover:border-red-500 hover:shadow-[0_0_15px_rgba(239,68,68,0.2)]' },
                 ].map((social, idx) => (
                   <a
@@ -176,7 +176,7 @@ export const Contact: React.FC = () => {
                     href={social.href}
                     target="_blank"
                     rel="noreferrer"
-                    className={`p-3 rounded-xl border border-white/10 dark:border-white/10 light:border-black/10 bg-white/5 text-slate-400 transition-all duration-300 hover:-translate-y-1 ${social.color}`}
+                    className={`p-3 rounded-xl border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 text-slate-500 dark:text-slate-400 transition-all duration-300 hover:-translate-y-1 ${social.color}`}
                   >
                     {social.icon}
                   </a>
@@ -193,12 +193,12 @@ export const Contact: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <div className="p-8 rounded-2xl glass-card border border-white/5 relative">
+            <div className="p-8 rounded-2xl glass-card border border-black/5 dark:border-white/5 relative">
               {/* Form Success Animation Overlay */}
               <AnimatePresence>
                 {submitSuccess && (
                   <motion.div 
-                    className="absolute inset-0 bg-dark-bg/95 dark:bg-dark-bg/95 light:bg-slate-50/98 rounded-2xl z-20 flex flex-col items-center justify-center text-center p-6"
+                    className="absolute inset-0 bg-slate-50/98 dark:bg-dark-bg/95 rounded-2xl z-20 flex flex-col items-center justify-center text-center p-6"
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.95 }}
@@ -211,10 +211,10 @@ export const Contact: React.FC = () => {
                     >
                       <CheckCircle className="w-16 h-16 text-emerald-400 glow-text-primary mb-4" />
                     </motion.div>
-                    <h4 className="text-xl font-display font-black text-white dark:text-white light:text-slate-900">
+                    <h4 className="text-xl font-display font-black text-slate-900 dark:text-white">
                       Message Sent Successfully!
                     </h4>
-                    <p className="text-sm text-slate-350 dark:text-slate-350 light:text-slate-700 font-sans mt-2 max-w-sm">
+                    <p className="text-sm text-slate-700 dark:text-slate-300 font-sans mt-2 max-w-sm">
                       Thank you for contacting me. I will review your inquiry and get back to you shortly.
                     </p>
                   </motion.div>
@@ -225,7 +225,7 @@ export const Contact: React.FC = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   {/* Name field */}
                   <div className="space-y-1.5">
-                    <label htmlFor="name" className="text-xs font-semibold text-slate-300 dark:text-slate-300 light:text-slate-700 uppercase tracking-wider">
+                    <label htmlFor="name" className="text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
                       Your Name
                     </label>
                     <div className="relative">
@@ -236,8 +236,8 @@ export const Contact: React.FC = () => {
                         value={form.name}
                         onChange={handleChange}
                         placeholder="John Doe"
-                        className={`w-full px-4 py-3 rounded-xl bg-slate-950/40 dark:bg-slate-950/40 light:bg-slate-100 border text-sm text-white dark:text-white light:text-slate-900 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 ${
-                          errors.name ? 'border-red-500' : 'border-white/5 dark:border-white/5 light:border-black/10'
+                        className={`w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-950/40 border text-sm text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 ${
+                          errors.name ? 'border-red-500' : 'border-black/10 dark:border-white/5'
                         }`}
                       />
                       {errors.name && (
@@ -251,7 +251,7 @@ export const Contact: React.FC = () => {
 
                   {/* Email field */}
                   <div className="space-y-1.5">
-                    <label htmlFor="email" className="text-xs font-semibold text-slate-300 dark:text-slate-300 light:text-slate-700 uppercase tracking-wider">
+                    <label htmlFor="email" className="text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
                       Your Email
                     </label>
                     <div className="relative">
@@ -262,8 +262,8 @@ export const Contact: React.FC = () => {
                         value={form.email}
                         onChange={handleChange}
                         placeholder="john@example.com"
-                        className={`w-full px-4 py-3 rounded-xl bg-slate-950/40 dark:bg-slate-950/40 light:bg-slate-100 border text-sm text-white dark:text-white light:text-slate-900 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 ${
-                          errors.email ? 'border-red-500' : 'border-white/5 dark:border-white/5 light:border-black/10'
+                        className={`w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-950/40 border text-sm text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 ${
+                          errors.email ? 'border-red-500' : 'border-black/10 dark:border-white/5'
                         }`}
                       />
                       {errors.email && (
@@ -278,7 +278,7 @@ export const Contact: React.FC = () => {
 
                 {/* Subject field */}
                 <div className="space-y-1.5">
-                  <label htmlFor="subject" className="text-xs font-semibold text-slate-300 dark:text-slate-300 light:text-slate-700 uppercase tracking-wider">
+                  <label htmlFor="subject" className="text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
                     Subject
                   </label>
                   <div className="relative">
@@ -289,8 +289,8 @@ export const Contact: React.FC = () => {
                       value={form.subject}
                       onChange={handleChange}
                       placeholder="Collaboration opportunity / Project proposal"
-                      className={`w-full px-4 py-3 rounded-xl bg-slate-950/40 dark:bg-slate-950/40 light:bg-slate-100 border text-sm text-white dark:text-white light:text-slate-900 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 ${
-                        errors.subject ? 'border-red-500' : 'border-white/5 dark:border-white/5 light:border-black/10'
+                      className={`w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-950/40 border text-sm text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 ${
+                        errors.subject ? 'border-red-500' : 'border-black/10 dark:border-white/5'
                       }`}
                     />
                     {errors.subject && (
@@ -304,7 +304,7 @@ export const Contact: React.FC = () => {
 
                 {/* Message field */}
                 <div className="space-y-1.5">
-                  <label htmlFor="message" className="text-xs font-semibold text-slate-300 dark:text-slate-300 light:text-slate-700 uppercase tracking-wider">
+                  <label htmlFor="message" className="text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
                     Message
                   </label>
                   <div className="relative">
@@ -315,8 +315,8 @@ export const Contact: React.FC = () => {
                       onChange={handleChange}
                       rows={5}
                       placeholder="Hi Ashok, I would love to collaborate with you on..."
-                      className={`w-full px-4 py-3 rounded-xl bg-slate-950/40 dark:bg-slate-950/40 light:bg-slate-100 border text-sm text-white dark:text-white light:text-slate-900 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 resize-none ${
-                        errors.message ? 'border-red-500' : 'border-white/5 dark:border-white/5 light:border-black/10'
+                      className={`w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-950/40 border text-sm text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 resize-none ${
+                        errors.message ? 'border-red-500' : 'border-black/10 dark:border-white/5'
                       }`}
                     />
                     {errors.message && (

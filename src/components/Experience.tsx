@@ -64,13 +64,13 @@ export const Experience: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           />
-          <p className="text-sm text-slate-400 dark:text-slate-400 light:text-slate-600 mt-4 max-w-lg mx-auto">
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-4 max-w-lg mx-auto">
             A professional timeline highlighting academic specializations, client products, and project experience.
           </p>
         </div>
 
         {/* Timeline Layout */}
-        <div className="relative border-l-2 border-white/5 dark:border-white/5 light:border-black/5 max-w-4xl mx-auto pl-6 sm:pl-10 space-y-12">
+        <div className="relative border-l-2 border-black/5 dark:border-white/5 max-w-4xl mx-auto pl-6 sm:pl-10 space-y-12">
           {experienceData.map((item, idx) => (
             <motion.div
               key={idx}
@@ -81,30 +81,30 @@ export const Experience: React.FC = () => {
               transition={{ duration: 0.7, delay: idx * 0.1 }}
             >
               {/* Timeline dot icon container */}
-              <span className="absolute -left-[45px] sm:-left-[57px] top-1 flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-slate-900 border border-white/10 text-accent shadow-[0_0_15px_rgba(6,182,212,0.15)] glow-text-accent">
+              <span className="absolute -left-[45px] sm:-left-[57px] top-1 flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-white dark:bg-slate-900 border border-black/10 dark:border-white/10 text-accent shadow-[0_0_10px_rgba(6,182,212,0.1)] dark:shadow-[0_0_15px_rgba(6,182,212,0.15)] glow-text-accent">
                 {item.icon}
               </span>
 
               {/* Experience Card */}
-              <div className="p-6 rounded-2xl glass-card border border-white/5 space-y-4">
+              <div className="p-6 rounded-2xl glass-card border border-black/5 dark:border-white/5 space-y-4">
                 {/* Meta details */}
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
                   <div>
                     <span className="text-xs font-semibold text-accent uppercase tracking-wider">
                       {item.category}
                     </span>
-                    <h3 className="text-xl font-display font-black text-white dark:text-white light:text-slate-800 mt-0.5">
+                    <h3 className="text-xl font-display font-black text-slate-800 dark:text-white mt-0.5">
                       {item.title}
                     </h3>
                   </div>
-                  <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-lg bg-white/5 dark:bg-white/5 light:bg-black/5 border border-white/5 text-xs text-slate-300 dark:text-slate-300 light:text-slate-600 font-medium font-sans shrink-0 self-start sm:self-center">
+                  <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-black/5 dark:border-white/5 text-xs text-slate-600 dark:text-slate-300 font-medium font-sans shrink-0 self-start sm:self-center">
                     <Calendar size={13} className="text-primary" />
                     <span>{item.period}</span>
                   </div>
                 </div>
 
                 {/* Description */}
-                <p className="text-sm text-slate-300 dark:text-slate-300 light:text-slate-700 leading-relaxed font-sans font-light">
+                <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-sans font-light">
                   {item.description}
                 </p>
 
@@ -113,7 +113,7 @@ export const Experience: React.FC = () => {
                   {item.skills.map((skill, skillIdx) => (
                     <span
                       key={skillIdx}
-                      className="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-white/5 dark:bg-white/5 light:bg-black/5 border border-white/5 text-slate-400 dark:text-slate-400 light:text-slate-500"
+                      className="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-black/5 dark:bg-white/5 border border-black/5 dark:border-white/5 text-slate-600 dark:text-slate-400"
                     >
                       {skill}
                     </span>

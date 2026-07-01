@@ -109,7 +109,7 @@ export const Navbar: React.FC = () => {
                     className={`relative px-3 py-1.5 text-sm font-medium tracking-wide transition-all duration-300 hover:text-accent font-sans ${
                       isActive 
                         ? 'text-accent glow-text-accent' 
-                        : 'text-slate-400 dark:text-slate-400 light:text-slate-600'
+                        : 'text-slate-600 dark:text-slate-400'
                     }`}
                   >
                     {link.label}
@@ -123,7 +123,7 @@ export const Navbar: React.FC = () => {
               {/* Theme Toggle */}
               <button
                 onClick={toggleTheme}
-                className="p-2 rounded-full border border-white/10 dark:border-white/10 light:border-black/10 bg-white/5 dark:bg-white/5 light:bg-black/5 hover:bg-white/10 dark:hover:bg-white/10 hover:border-accent hover:text-accent transition-all duration-300 text-slate-300 dark:text-slate-300 light:text-slate-700"
+                className="p-2 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 hover:border-accent hover:text-accent transition-all duration-300 text-slate-700 dark:text-slate-300"
                 aria-label="Toggle Theme"
               >
                 {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
@@ -134,7 +134,7 @@ export const Navbar: React.FC = () => {
             <div className="flex md:hidden items-center space-x-3">
               <button
                 onClick={toggleTheme}
-                className="p-2 rounded-full border border-white/10 bg-white/5 text-slate-300 dark:text-slate-300 light:text-slate-700 hover:bg-white/10 transition-all duration-300"
+                className="p-2 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 text-slate-700 dark:text-slate-300 hover:bg-black/10 dark:hover:bg-white/10 transition-all duration-300"
                 aria-label="Toggle Theme"
               >
                 {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
@@ -142,7 +142,7 @@ export const Navbar: React.FC = () => {
 
               <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="p-2 rounded-lg text-slate-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-accent transition-colors duration-300"
+                className="p-2 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-accent transition-colors duration-300"
                 aria-expanded="false"
               >
                 {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -158,7 +158,7 @@ export const Navbar: React.FC = () => {
             isOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
           }`}
         >
-          <div className="px-2 pt-2 pb-4 space-y-1 bg-dark-bg/95 dark:bg-dark-bg/95 light:bg-slate-50 shadow-inner border-t border-white/5 mt-2 backdrop-blur-lg">
+          <div className="px-2 pt-2 pb-4 space-y-1 bg-slate-50/95 dark:bg-dark-bg/95 shadow-inner border-t border-black/5 dark:border-white/5 mt-2 backdrop-blur-lg">
             {navLinks.map((link) => {
               const id = link.href.substring(1);
               const isActive = activeSection === id;
@@ -170,7 +170,7 @@ export const Navbar: React.FC = () => {
                   className={`block px-4 py-2.5 rounded-lg text-base font-medium transition-all duration-200 ${
                     isActive
                       ? 'bg-gradient-to-r from-primary/10 to-secondary/10 text-accent font-semibold border-l-4 border-accent'
-                      : 'text-slate-400 dark:text-slate-400 light:text-slate-700 hover:bg-white/5 hover:text-slate-200'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-black/5 dark:hover:bg-white/5 hover:text-slate-900 dark:hover:text-slate-200'
                   }`}
                 >
                   {link.label}

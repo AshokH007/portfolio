@@ -69,7 +69,7 @@ export const Certifications: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           />
-          <p className="text-sm text-slate-400 dark:text-slate-400 light:text-slate-600 mt-4 max-w-lg mx-auto font-sans">
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-4 max-w-lg mx-auto font-sans">
             Professional credentials and specializations completed.
           </p>
         </div>
@@ -79,7 +79,7 @@ export const Certifications: React.FC = () => {
           {certificationsData.map((cert, index) => (
             <motion.div
               key={index}
-              className="p-6 rounded-2xl glass-card border border-white/5 flex flex-col justify-between relative overflow-hidden group interactive-card"
+              className="p-6 rounded-2xl glass-card border border-black/5 dark:border-white/5 flex flex-col justify-between relative overflow-hidden group interactive-card"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -96,13 +96,13 @@ export const Certifications: React.FC = () => {
                       <Award size={22} />
                     </div>
                     <div>
-                      <h3 className="text-lg font-display font-black text-white dark:text-white light:text-slate-800">
+                      <h3 className="text-lg font-display font-black text-slate-800 dark:text-white">
                         {cert.title}
                       </h3>
-                      <p className="text-xs text-slate-400 font-sans mt-0.5">{cert.issuer}</p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 font-sans mt-0.5">{cert.issuer}</p>
                     </div>
                   </div>
-                  <span className="text-[10px] font-semibold text-slate-400 bg-white/5 dark:bg-white/5 light:bg-black/5 px-2.5 py-1 rounded-md border border-white/5">
+                  <span className="text-[10px] font-semibold text-slate-600 dark:text-slate-400 bg-black/5 dark:bg-white/5 px-2.5 py-1 rounded-md border border-black/5 dark:border-white/5">
                     {cert.date}
                   </span>
                 </div>
@@ -116,7 +116,7 @@ export const Certifications: React.FC = () => {
                     {cert.skills.map((skill, idx) => (
                       <span
                         key={idx}
-                        className="inline-flex items-center space-x-1 px-2 py-1 rounded bg-slate-950/40 border border-white/5 text-[10px] font-medium text-slate-300 font-sans"
+                        className="inline-flex items-center space-x-1 px-2 py-1 rounded bg-slate-100 dark:bg-slate-950/40 border border-black/5 dark:border-white/5 text-[10px] font-medium text-slate-700 dark:text-slate-300 font-sans"
                       >
                         <CheckCircle2 size={10} className="text-accent shrink-0" />
                         <span>{skill}</span>
@@ -127,13 +127,13 @@ export const Certifications: React.FC = () => {
               </div>
 
               {/* Bottom Credential Bar */}
-              <div className="mt-6 pt-4 border-t border-white/5 dark:border-white/5 light:border-black/5 flex items-center justify-between text-[11px] text-slate-400 font-mono">
+              <div className="mt-6 pt-4 border-t border-black/5 dark:border-white/5 flex items-center justify-between text-[11px] text-slate-600 dark:text-slate-400 font-mono">
                 <span className="flex items-center space-x-1">
                   <ShieldCheck size={13} className="text-emerald-400" />
                   <span>Credential ID:</span>
-                  <span className="text-slate-300 font-semibold">{cert.credentialId}</span>
+                  <span className="text-slate-700 dark:text-slate-300 font-semibold">{cert.credentialId}</span>
                 </span>
-                <span className="text-accent font-semibold tracking-wider uppercase text-[9px] hover:text-white transition-colors duration-300 cursor-pointer">
+                <span className="text-accent font-semibold tracking-wider uppercase text-[9px] hover:text-slate-900 dark:hover:text-white transition-colors duration-300 cursor-pointer">
                   Verify Record
                 </span>
               </div>

@@ -23,12 +23,16 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const root = window.document.documentElement;
     const body = window.document.body;
     
-    if (theme === 'light') {
-      root.classList.add('light');
-      body.classList.add('light');
-    } else {
+    if (theme === 'dark') {
+      root.classList.add('dark');
+      body.classList.add('dark');
       root.classList.remove('light');
       body.classList.remove('light');
+    } else {
+      root.classList.add('light');
+      body.classList.add('light');
+      root.classList.remove('dark');
+      body.classList.remove('dark');
     }
     
     localStorage.setItem('portfolio-theme', theme);

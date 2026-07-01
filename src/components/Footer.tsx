@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative py-12 bg-dark-bg border-t border-white/5 dark:border-white/5 light:border-black/5 font-sans">
+    <footer className="relative py-12 bg-slate-100 dark:bg-dark-bg border-t border-black/5 dark:border-white/5 font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
         
         {/* Left Side: Brand name and heart */}
@@ -38,7 +38,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Middle: Short Links */}
-        <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-semibold text-slate-400">
+        <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-semibold text-slate-500 dark:text-slate-400">
           {['Home', 'About', 'Skills', 'Projects', 'Services', 'Contact'].map((sec) => (
             <a
               key={sec}
@@ -67,7 +67,7 @@ export const Footer: React.FC = () => {
               href={soc.href}
               target="_blank"
               rel="noreferrer"
-              className="p-2 rounded-lg border border-white/5 bg-white/2 hover:bg-white/5 hover:border-slate-500 text-slate-400 hover:text-white transition-all duration-300"
+              className="p-2 rounded-lg border border-black/5 dark:border-white/5 bg-black/2 dark:bg-white/2 hover:bg-black/5 dark:hover:bg-white/5 hover:border-slate-500 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-all duration-300"
             >
               {soc.icon}
             </a>

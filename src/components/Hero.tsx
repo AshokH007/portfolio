@@ -83,11 +83,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
             </div>
 
             <div className="space-y-2">
-              <h1 className="text-4xl sm:text-5xl lg:text-7xl font-display font-black tracking-tight text-white dark:text-white light:text-slate-900 leading-none">
+              <h1 className="text-4xl sm:text-5xl lg:text-7xl font-display font-black tracking-tight text-slate-900 dark:text-white leading-none">
                 ASHOK HIREMATH
               </h1>
               
-              <div className="h-10 sm:h-12 flex items-center text-xl sm:text-2xl lg:text-3xl font-display font-semibold text-slate-300 dark:text-slate-300 light:text-slate-700">
+              <div className="h-10 sm:h-12 flex items-center text-xl sm:text-2xl lg:text-3xl font-display font-semibold text-slate-700 dark:text-slate-300">
                 <span className="mr-2">I am a</span>
                 <span className="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent typing-cursor font-bold font-display">
                   {displayText}
@@ -95,7 +95,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               </div>
             </div>
 
-            <p className="text-base sm:text-lg text-slate-400 dark:text-slate-400 light:text-slate-600 max-w-xl font-normal leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-xl font-normal leading-relaxed">
               Transforming ideas into intelligent digital solutions through AI, software development, and innovation. Dedicated to building intelligent systems and full-stack automation.
             </p>
 
@@ -120,7 +120,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               <a
                 href="/resume.pdf"
                 download="Ashok_Hiremath_Resume.pdf"
-                className="w-full sm:w-auto px-6 py-3 rounded-xl border border-white/10 dark:border-white/10 light:border-black/10 bg-white/5 dark:bg-white/5 light:bg-black/5 hover:bg-white/10 hover:border-accent hover:text-accent text-slate-300 dark:text-slate-300 light:text-slate-700 font-medium transition-all duration-300 flex items-center justify-center space-x-2"
+                className="w-full sm:w-auto px-6 py-3 rounded-xl border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 hover:border-accent hover:text-accent text-slate-700 dark:text-slate-300 font-medium transition-all duration-300 flex items-center justify-center space-x-2"
               >
                 <Download size={18} />
                 <span>Download Resume</span>
@@ -128,7 +128,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
 
               <button
                 onClick={onOpenResume}
-                className="w-full sm:w-auto px-6 py-3 rounded-xl border border-white/10 dark:border-white/10 light:border-black/10 bg-white/5 dark:bg-white/5 light:bg-black/5 hover:bg-white/10 hover:border-accent hover:text-accent text-slate-300 dark:text-slate-300 light:text-slate-700 font-medium transition-all duration-300 flex items-center justify-center space-x-2 cursor-pointer"
+                className="w-full sm:w-auto px-6 py-3 rounded-xl border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 hover:border-accent hover:text-accent text-slate-700 dark:text-slate-300 font-medium transition-all duration-300 flex items-center justify-center space-x-2 cursor-pointer"
               >
                 <Eye size={18} />
                 <span>View Resume</span>

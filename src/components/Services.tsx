@@ -61,7 +61,7 @@ export const Services: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           />
-          <p className="text-sm text-slate-400 dark:text-slate-400 light:text-slate-600 mt-4 max-w-lg mx-auto font-sans">
+          <p className="text-sm text-slate-600 dark:text-slate-400 mt-4 max-w-lg mx-auto font-sans">
             Here are the primary tech solutions and software engineering services I offer to clients and enterprises.
           </p>
         </div>
@@ -71,7 +71,7 @@ export const Services: React.FC = () => {
           {servicesData.map((service, index) => (
             <motion.div
               key={index}
-              className="p-8 rounded-2xl glass-card border border-white/5 flex flex-col md:flex-row items-start md:space-x-6 space-y-4 md:space-y-0 relative overflow-hidden group interactive-card"
+              className="p-8 rounded-2xl glass-card border border-black/5 dark:border-white/5 flex flex-col md:flex-row items-start md:space-x-6 space-y-4 md:space-y-0 relative overflow-hidden group interactive-card"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -87,10 +87,10 @@ export const Services: React.FC = () => {
 
               {/* Text info */}
               <div className="space-y-2">
-                <h3 className="text-xl font-display font-black text-white dark:text-white light:text-slate-800 group-hover:text-accent transition-colors duration-300">
+                <h3 className="text-xl font-display font-black text-slate-800 dark:text-white group-hover:text-accent transition-colors duration-300">
                   {service.title}
                 </h3>
-                <p className="text-sm text-slate-350 dark:text-slate-350 light:text-slate-700 leading-relaxed font-sans font-light">
+                <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-sans font-light">
                   {service.description}
                 </p>
               </div>
